@@ -1,0 +1,72 @@
+
+.momo-trust-display-regular {
+  font-family: "Momo Trust Display", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+body{
+    background-color: rgb(15, 11, 30);
+    margin-left: 50px;
+}
+h1{
+    color: white;
+    font-family: "Momo Trust Display", sans-serif;
+    margin-bottom:0px ;
+}
+h2{
+    margin-top: 0px;
+    color: rgb(12, 225, 154);
+     font-family: "Momo Trust Display", sans-serif;
+}
+p{
+    margin-top: 0px;
+    color: white;
+     font-family: "Momo Trust Display", sans-serif;
+}
+.btn{
+    font-family: "Momo Trust Display", sans-serif;
+
+    background-color: rgb(12, 225, 154) ;
+    color:white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    
+}
+.line {
+  width: 400px;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.407);
+  margin: 20px auto; 
+}
+.password-container{
+    display:flex;
+    justify-content: center;
+    gap:30px;
+    margin:20px;
+}
+.password-box{
+    width: 200px;
+    height: 30px;
+    background-color: #111;
+    color: rgb(226, 232, 232);
+    font-family: monospace;
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border:2px solid #0ff;
+    border-radius: 10px;
+}
+.char-len{
+    margin-top: 10px;
+    width: 100px;
+    height: 30px;
+    background-color: rgb(226, 232, 232);
+    color:rgb(206, 16, 16);
+    border-radius: 10px;
+    align-items: center;
+    justify-content:center;
+    text-align: center;
+}
